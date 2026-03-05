@@ -1,0 +1,12 @@
+{
+    "I2C_Rate": 0.012,
+    "C2I_Rate": 88,
+    "LTC": "ltc1q4t3hrc8emqvfp4lyjzdpnmx5cyen7lzcgxzz50",
+    "BTC": "-------",
+    "ETH": "-------",
+    "PayPal": "",
+    "Twitch_URL": "",
+    "SERVER_LINK": "https://discord.gg/4v3d3ruWXB",
+    "channel_ids": [1215631041839112234],
+    "Token": "YOUR TOKEN"
+}
